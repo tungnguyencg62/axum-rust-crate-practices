@@ -1,0 +1,10 @@
+{
+  // Analyze every crate with all features, so code behind
+  // #[cfg(feature = "openapi")] in rust-backend-framework is checked by the editor.
+  "rust-analyzer.cargo.features": "all",
+  // Two separate Cargo projects live in this folder.
+  "rust-analyzer.linkedProjects": [
+    // "api/Cargo.toml",
+    "Cargo.toml"
+  ]
+}
